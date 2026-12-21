@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "integration-test-20261221-01",
+    "title": "TESTE — Radar RollerCoin",
+    "message": "Integração GitHub → Chrome → Windows. Alerta de teste, sem promoção real.",
+    "type": "test",
+    "priority": "urgent",
+    "urgent": true,
+    "url": "https://github.com/thiagoslinhares1-art/rollercoin-radar",
+    "created_at": "2026-12-21T16:28:22.846Z",
+    "expires_at": "2026-12-21T17:28:22.846Z"
+  }
+]
