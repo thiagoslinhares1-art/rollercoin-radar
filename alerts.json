@@ -2,7 +2,7 @@
   {
     "id": "christmas-puzzle-20261222",
     "title": "Puzzle de Natal",
-    "message": "Resting Grinch Face: 1,3 EH/s +2%; Unreal 163 EH/s +90%. Inclui Silent Night. Prazo exato não confirmado.",
+    "message": "Resting Grinch Face: 1,3 EH/s +2%; Unreal 163 EH/s +90%. Inclui Silent Night. Termina em 24/12; horário não confirmado.",
     "type": "event",
     "priority": "high",
     "urgent": false,
@@ -14,14 +14,14 @@
   {
     "id": "christmas-progression-20261222",
     "title": "Progressão de Natal",
-    "message": "Chimney Sweep: 2,1 EH/s +4%; Unreal 265 EH/s +80%. Inclui outra Silent Night; Freon dá XP adicional. Prazo exato não confirmado.",
+    "message": "Chimney Sweep: 2,1 EH/s +4%; Unreal 265 EH/s +80%. Inclui outra Silent Night; Freon dá XP adicional. Encerra 24/12 às 12h de Brasília, segundo Minaryganar.",
     "type": "event",
     "priority": "high",
     "urgent": false,
     "url": "https://t.me/s/RollerCoin_official",
     "code": null,
     "created_at": "2026-12-22T18:16:26Z",
-    "expires_at": null
+    "expires_at": "2026-12-24T15:00:00Z"
   },
   {
     "id": "rollerpvp-20261223",
@@ -34,5 +34,29 @@
     "code": null,
     "created_at": "2026-12-22T18:16:26Z",
     "expires_at": "2026-12-23T16:00:00Z"
+  },
+  {
+    "id": "pol-boost-20261222",
+    "title": "POL: até +100% nas recompensas",
+    "message": "Diamond a Emerald: boost de até 100% por sete dias. Confira a taxa da sua liga antes de realocar poder.",
+    "type": "event",
+    "priority": "high",
+    "urgent": false,
+    "url": "https://t.me/s/RollerCoin_official",
+    "code": null,
+    "created_at": "2026-12-22T21:16:26Z",
+    "expires_at": "2026-12-29T19:11:00Z"
+  },
+  {
+    "id": "off-piste-20261222",
+    "title": "Off-piste: 30% de desconto",
+    "message": "3,25 EH/s +3%; Unreal 405 EH/s +75%. Preço e prazo não confirmados.",
+    "type": "discount",
+    "priority": "high",
+    "urgent": false,
+    "url": "https://t.me/s/RollerCoin_official",
+    "code": null,
+    "created_at": "2026-12-22T21:16:26Z",
+    "expires_at": null
   }
 ]
