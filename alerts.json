@@ -46,5 +46,29 @@
     "code": null,
     "created_at": "2026-12-22T21:16:26Z",
     "expires_at": null
+  },
+  {
+    "id": "hamwars-xmas-20261223",
+    "title": "HamWars gratuito: recompensas de Natal",
+    "message": "Ranking: 1º Cuscuz, 2º GFeast, 3º 2500 Freon, 4–10 500 Freon, 11–100 5 RLT, 101–200 2 RLT, 201–1000 1 RLT, 1001+ 50 RST. Confira o prazo no jogo; horário não confirmado.",
+    "type": "event",
+    "priority": "urgent",
+    "urgent": true,
+    "url": "https://t.co/xjsbEq5dVj",
+    "expires_at": null,
+    "code": null,
+    "created_at": "2026-12-24T04:16:27Z"
+  },
+  {
+    "id": "krampus-forge-20261224",
+    "title": "Krampus: descontos oficiais da Forge",
+    "message": "24–27/12: 3 Silent Night = 15%, 4 = 25%, 5 = 40%. Preço base ainda não confirmado. Compare antes de gastar.",
+    "type": "discount",
+    "priority": "high",
+    "urgent": false,
+    "url": "https://rollercoin.com/blog/meet-krampus-hamster",
+    "expires_at": null,
+    "code": null,
+    "created_at": "2026-12-24T04:16:27Z"
   }
 ]
