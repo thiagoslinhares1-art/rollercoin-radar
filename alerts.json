@@ -70,5 +70,17 @@
     "code": null,
     "created_at": "2026-12-24T16:16:27Z",
     "expires_at": null
+  },
+  {
+    "id": "santa-little-menace-20261224",
+    "title": "Santa’s Little Menace: metas confirmadas",
+    "message": "Minaryganar: Silent Night (4 EH/s +1%) no nível 23, 1.317.000 pontos; nível 4 oferece Hamry Frod 50 PH/s +18% por 4.000 pontos. Confira no jogo antes de gastar. Encerra 27/12 às 12h de Brasília.",
+    "type": "event",
+    "priority": "high",
+    "urgent": false,
+    "url": "https://minaryganar.com/rollercoin/events/progression/santa-s-little-menace?lang=en",
+    "code": null,
+    "created_at": "2026-12-25T02:16:26Z",
+    "expires_at": "2026-12-27T15:00:00Z"
   }
 ]
