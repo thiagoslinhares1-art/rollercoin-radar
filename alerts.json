@@ -94,5 +94,29 @@
     "urgent": false,
     "code": null,
     "created_at": "2026-12-25T03:16:26Z"
+  },
+  {
+    "id": "hashpower-hunt-202612",
+    "title": "Hashpower Hunt: capítulo gratuito",
+    "message": "Complete o primeiro capítulo sem depósito para receber a primeira recompensa e uma entrada no sorteio da temporada. Evento até 31/12; horário final não confirmado.",
+    "type": "event",
+    "priority": "high",
+    "urgent": false,
+    "url": "https://creators.rollercoin.com/quests",
+    "code": null,
+    "created_at": "2026-12-26T02:16:26Z",
+    "expires_at": null
+  },
+  {
+    "id": "ltc-withdrawal-20261224",
+    "title": "LTC: mínimo de saque reduzido",
+    "message": "Anúncio oficial de 24/12: mínimo de saque caiu de 5 para 3 LTC, permanentemente.",
+    "type": "news",
+    "priority": "normal",
+    "urgent": false,
+    "url": "https://t.me/RollerCoin_official/4155",
+    "code": null,
+    "created_at": "2026-12-26T02:16:26Z",
+    "expires_at": null
   }
 ]
