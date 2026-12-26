@@ -118,5 +118,17 @@
     "code": null,
     "created_at": "2026-12-26T02:16:26Z",
     "expires_at": null
+  },
+  {
+    "id": "epic-taste-test-20261226",
+    "title": "Winter Loot: Epic Taste Test",
+    "message": "4,5 EH/s +36% garantidos ao completar todas as etapas. Prazo e requisitos não confirmados; confira antes de depositar.",
+    "type": "event",
+    "priority": "high",
+    "urgent": false,
+    "url": "https://t.me/rollercoin_official/4164",
+    "code": null,
+    "created_at": "2026-12-26T17:10:00Z",
+    "expires_at": null
   }
 ]
