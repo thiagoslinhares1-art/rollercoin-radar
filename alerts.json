@@ -118,5 +118,17 @@
     "code": null,
     "created_at": "2026-12-26T17:10:00Z",
     "expires_at": null
+  },
+  {
+    "id": "home-alone-20261227",
+    "title": "Home Alone: recompensas por progressão",
+    "message": "Até 28/12 às 12h de Brasília. Minar y Ganar registra 500 pontos por jogo: 3 vitórias para alcançar Bit My Heart (10 PH/s +2,5%) e 5 para alcançar 15 RST, sem multiplicador. Confirme no jogo; fontes comunitárias concordam sobre o evento.",
+    "type": "event",
+    "priority": "urgent",
+    "urgent": true,
+    "url": "https://minaryganar.com/rollercoin/events/progression/home-alone?lang=en",
+    "code": null,
+    "created_at": "2026-12-27T21:16:27Z",
+    "expires_at": "2026-12-28T15:00:00Z"
   }
 ]
