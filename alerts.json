@@ -38,10 +38,10 @@
   {
     "id": "krampus-forge-20261224",
     "title": "Krampus: descontos oficiais da Forge",
-    "message": "24–27/12: 3 Silent Night = 15%, 4 = 25%, 5 = 40%. Preço base ainda não confirmado. Compare antes de gastar.",
+    "message": "Último dia anunciado (27/12), horário não confirmado. 3 Silent Night = 15%, 4 = 25%, 5 = 40%. Confira o cronômetro da Forge antes de gastar.",
     "type": "discount",
-    "priority": "high",
-    "urgent": false,
+    "priority": "urgent",
+    "urgent": true,
     "url": "https://rollercoin.com/blog/meet-krampus-hamster",
     "expires_at": null,
     "code": null,
@@ -58,18 +58,6 @@
     "code": null,
     "created_at": "2026-12-24T16:16:27Z",
     "expires_at": null
-  },
-  {
-    "id": "santa-little-menace-20261224",
-    "title": "Santa’s Little Menace: metas confirmadas",
-    "message": "Minaryganar: Silent Night (4 EH/s +1%) no nível 23, 1.317.000 pontos; nível 4 oferece Hamry Frod 50 PH/s +18% por 4.000 pontos. Confira no jogo antes de gastar. Encerra 27/12 às 12h de Brasília.",
-    "type": "event",
-    "priority": "high",
-    "urgent": false,
-    "url": "https://minaryganar.com/rollercoin/events/progression/santa-s-little-menace?lang=en",
-    "code": null,
-    "created_at": "2026-12-25T02:16:26Z",
-    "expires_at": "2026-12-27T15:00:00Z"
   },
   {
     "id": "xrp-boost-20261224",
@@ -89,7 +77,7 @@
     "message": "Puzzle até 28/12: Blacklist Unreal 200 EH/s +100%, sem merge; inclui Silent Night. Confira custos antes de gastar.",
     "type": "event",
     "url": "https://t.me/RollerCoin_official/4159",
-    "expires_at": null,
+    "expires_at": "2026-12-28T15:00:00Z",
     "priority": "high",
     "urgent": false,
     "code": null,
