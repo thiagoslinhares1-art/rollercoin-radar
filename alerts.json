@@ -36,18 +36,6 @@
     "created_at": "2026-12-24T04:16:27Z"
   },
   {
-    "id": "krampus-forge-20261224",
-    "title": "Krampus: descontos oficiais da Forge",
-    "message": "Último dia anunciado (27/12), horário não confirmado. 3 Silent Night = 15%, 4 = 25%, 5 = 40%. Confira o cronômetro da Forge antes de gastar.",
-    "type": "discount",
-    "priority": "urgent",
-    "urgent": true,
-    "url": "https://rollercoin.com/blog/meet-krampus-hamster",
-    "expires_at": null,
-    "code": null,
-    "created_at": "2026-12-24T04:16:27Z"
-  },
-  {
     "id": "zealy-meltdown-20261223",
     "title": "Zealy Meltdown Sprint: prêmios por ranking",
     "message": "Anúncio oficial de 23/12: 1.000 USDT distribuídos entre top 20 e 1.625 RLT entre posições 21–100. Confira se ainda aceita participação e o prazo no anúncio; encerramento não confirmado.",
@@ -66,18 +54,6 @@
     "type": "event",
     "url": "https://t.me/RollerCoin_official/4158",
     "expires_at": "2026-12-31T16:14:00Z",
-    "priority": "high",
-    "urgent": false,
-    "code": null,
-    "created_at": "2026-12-25T03:16:26Z"
-  },
-  {
-    "id": "naughty-list-20261224",
-    "title": "The Naughty List: Blacklist Unreal",
-    "message": "Puzzle até 28/12: Blacklist Unreal 200 EH/s +100%, sem merge; inclui Silent Night. Confira custos antes de gastar.",
-    "type": "event",
-    "url": "https://t.me/RollerCoin_official/4159",
-    "expires_at": "2026-12-28T15:00:00Z",
     "priority": "high",
     "urgent": false,
     "code": null,
@@ -120,15 +96,15 @@
     "expires_at": null
   },
   {
-    "id": "home-alone-20261227",
-    "title": "Home Alone: recompensas por progressão",
-    "message": "Até 28/12 às 12h de Brasília. Minar y Ganar registra 500 pontos por jogo: 3 vitórias para alcançar Bit My Heart (10 PH/s +2,5%) e 5 para alcançar 15 RST, sem multiplicador. Confirme no jogo; fontes comunitárias concordam sobre o evento.",
+    "id": "multiverse-everything-20261228",
+    "title": "Everything: 50 EH/s +50% na Forge",
+    "message": "Evento 28/12–02/01. Colete 4 Everywhere nos eventos Hamster-Verse e Party Like Hero (28–30/12), New Year, Same Chaos e The Final Braincell (30/12–02/01). Forge com 4: taxa zero, 3h; com 3: 100 RLT; com 2: 200 RLT. Custos para obter os 4 não confirmados; confira os marcos antes de gastar. Horário final não divulgado.",
     "type": "event",
     "priority": "urgent",
     "urgent": true,
-    "url": "https://minaryganar.com/rollercoin/events/progression/home-alone?lang=en",
+    "url": "https://rollercoin.com/blog/multiverse-afterparty",
     "code": null,
-    "created_at": "2026-12-27T21:16:27Z",
-    "expires_at": "2026-12-28T15:00:00Z"
+    "created_at": "2026-12-28T17:16:26Z",
+    "expires_at": null
   }
 ]
