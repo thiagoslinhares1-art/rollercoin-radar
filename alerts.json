@@ -106,5 +106,17 @@
     "code": null,
     "created_at": "2026-12-28T17:16:26Z",
     "expires_at": null
+  },
+  {
+    "id": "party-like-hero-target-20261228",
+    "title": "Everywhere: meta de 15,84 milhões de pontos",
+    "message": "Party Like Hero: nível 26, 15.839.250 pontos. Multiplicador com 50% de desconto anunciado; 500 pontos por jogo, 1.500 por expedição conforme Minar y Ganar. Confira custos antes de gastar; termina 30/12 às 12h de Brasília.",
+    "type": "event",
+    "priority": "urgent",
+    "urgent": true,
+    "url": "https://minaryganar.com/rollercoin/events/progression/party-like-hero?lang=en",
+    "code": null,
+    "created_at": "2026-12-29T02:16:27Z",
+    "expires_at": "2026-12-30T15:00:00Z"
   }
 ]
